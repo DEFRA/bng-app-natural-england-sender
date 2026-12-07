@@ -23,7 +23,7 @@ services:
 
   ################################################################################
 
-  cdp-node-backend-no-db-template:
+  bng-app-natural-england-sender:
     build:
       context: .
       target: development
